@@ -131,7 +131,7 @@
 
 <div align="center">
 
-[![Anushree's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=banerjeeanushree7-gif&theme=tokyo-night&hide_border=true)](https://github.com/banerjeeanushree7-gif)
+[![Anushree's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=banerjeeanushree7-gif&theme=tokyo-night&hide_border=true)](https://github.com/Ashutosh00710/github-readme-activity-graph)
 
 </div>
 
